@@ -11,7 +11,6 @@
     },
     "force_management": {
       "moving_force_pct": 50,
-      "contact_force_pct": 20,
       "grasping_force_pct": 15.0,
       "idle_force_pct": 10
     },
